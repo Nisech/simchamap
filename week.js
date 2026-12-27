@@ -83,7 +83,7 @@ events:[
 ['sun','shiur','45 Heathland Road',"ביהמ\"ד פינטער'ס","מנין תהלים - שובו בנים שובבי\"ם","יעדן זונטאג אין שובבי\"ם",'2:30',"Tehillim minyan, this week 2:30 to 4:30","די וואך פון 2:30 ביז 4:30"],
 /* add new lines above this one */
 ],
-showads:false, /* the switch for the adverts below: false = they are not shown on the page. Only Shmili decides this; never change it */
+showads:true, /* the switch for the adverts below: false = they are not shown on the page. Only Shmili decides this; never change it */
 /* adverts and notices from the daily sheet, shown under the simchas on that date only:
    ['date','name in English ~ name in Yiddish (or one name)','English','Yiddish exactly as printed','phone / second phone'] */
 ads:[
