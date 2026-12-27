@@ -71,10 +71,9 @@ strong,.ev .who strong,#sug button,#sug2 button,#sug3 button{unicode-bidi:plaint
 [dir=rtl] .kind{padding:0 0 0 26px}[dir=rtl] .leaflet-container a.leaflet-popup-close-button{right:auto;left:0}[dir=rtl] .x{margin:-8px 0 0 -10px}[dir=rtl] .ml a,[dir=rtl] .src strong+br{direction:ltr}
 header{align-items:center}#lang{margin-inline-start:auto;font-size:15px;padding:0 12px}h1{flex:0 1 auto}header p{white-space:nowrap}header .src p{white-space:normal}
 .top{display:flex;align-items:center;gap:12px;justify-content:space-between}.top h2{font-size:26px;margin:0}
-#views{position:relative;background:#17202b;color:#fff;border-radius:18px;padding:5px 12px 5px 34px;font-size:14px;font-weight:700;line-height:1.4;white-space:nowrap;direction:ltr}[dir=rtl] #views{direction:rtl;padding:5px 34px 5px 12px}#views[hidden]{display:none}#views::before{content:"";position:absolute;inset-inline-start:11px;top:8px;width:15px;height:15px;border-radius:80% 0;background:radial-gradient(circle,#17202b 0 2.5px,#fff 3px);transform:rotate(45deg)}
 #route{margin-top:34px;border-top:6px solid #e8ebef;padding-top:22px}#mapw h2{padding:22px 16px 12px;border-top:6px solid #e8ebef}#mapbox{border-top:1px solid var(--line)}aside{padding-bottom:28px}footer{margin:0;padding:18px 16px 90px}
 #jump{position:fixed;z-index:3000;left:12px;bottom:14px;border:2px solid #fff;border-radius:26px;background:#1556b8;color:#fff;font-weight:700;min-height:50px;padding:0 18px;box-shadow:0 2px 12px #0006}#jump[hidden]{display:none}
-@media(min-width:900px){main{display:grid;grid-template-columns:480px minmax(0,1fr)}#mapw{position:sticky;top:0;height:100vh;border-inline-start:1px solid var(--line)}#mapw h2{display:none}#mapbox{height:100%;border:0}footer{grid-column:1/-1;border-top:1px solid var(--line);padding-bottom:24px}#jump{display:none}}
+@media(min-width:900px){main{display:grid;grid-template-columns:480px minmax(0,1fr)}#mapw{position:sticky;top:0;height:100vh;border-inline-start:1px solid var(--line)}#mapw h2{display:none}#mapbox{height:100%;border:0}#mapw{grid-column:2;grid-row:1/3}footer{grid-column:1;border-top:1px solid var(--line);padding-bottom:24px}#jump{display:none}}
 @media(max-width:480px){h1{font-size:24px}[dir=rtl] h1{font-size:21px}header{column-gap:8px}#lang{padding:0 10px}}
 .gh{position:sticky;top:0;z-index:5;display:flex;align-items:center;gap:10px;margin:0;padding:10px 14px;border-radius:10px 10px 0 0;background:color-mix(in srgb,var(--c) 86%,#000);color:#fff;font-size:19px;line-height:1.25;font-weight:800}#list section{margin-top:26px}#list section:first-of-type{margin-top:12px}.gh b{margin-inline-start:auto;background:#fff;color:#17202b;border-radius:14px;min-width:28px;padding:1px 8px;text-align:center;font-size:15px}
 #list{border-top:0}#list .ev{grid-template-columns:1fr auto;padding:12px 14px;border:1px solid var(--line);border-top:0;border-inline-start:5px solid var(--c)}#list .lnk{grid-column:1}
@@ -91,17 +90,11 @@ header{align-items:center}#lang{margin-inline-start:auto;font-size:15px;padding:
 <style>#jump{bottom:76px}#inst{display:none;gap:10px;align-items:center;background:#1556b8;color:#fff;padding:10px 16px;font-weight:700}#inst.on{display:flex}#inst span{flex:1}#inst .btn{background:#fff;color:#1556b8;flex:none}#inst .no{background:none;border:0;color:#fff;font-size:24px;min-width:44px;min-height:44px}#ios{display:none;position:fixed;inset:0;z-index:6000;background:#17202b99;padding:16px;align-items:end}#ios.on{display:flex}#ios div{background:#fff;border-radius:14px;padding:20px;max-width:480px;margin:0 auto;width:100%}#ios ol{padding-inline-start:22px;margin:10px 0 16px}#ios li{margin:8px 0}</style>
 </head><body>
 <div id="inst"><span id="it"></span><button class="btn" id="ib"></button><button class="no" id="ix" aria-label="Close">×</button></div><div id="ios" role="dialog" aria-modal="true"><div><strong id="ih"></strong><ol id="il"></ol><button class="btn" id="ic"></button></div></div>
-<header><h1>SH Simchas</h1><button class="btn alt" id="lang"></button><p><span dir="rtl" id="parsha"></span></p><button class="btn dlb" data-ask>Download or print</button><div class="src"><p><strong>This page is not a Kol Mevasr project.</strong> <span>It's made separately, with credit to them.</span></p>
-<p>For the most accurate and latest information, join the email list of <bdi><strong>קול מבשר - היום יום</strong></bdi>.</p>
-<p id="det"></p>
-<p><a class="pap" href="https://groups.google.com/g/mevasrhayoim05" target="_blank" rel="noopener">See the original sheets</a></p>
-<details><summary>Join their email list</summary>
-<p><strong>The daily Hayoim Yoim and the Friday Kol Mevasr</strong><br>Send an email to:</p><div class="ml"><a href="mailto:mevasrhayoim05+subscribe@googlegroups.com">mevasrhayoim05+subscribe@googlegroups.com</a><button class="btn alt" data-mail="mevasrhayoim05+subscribe@googlegroups.com">Copy</button></div>
-<p><strong>Only the Kol Mevasr, not the daily Hayoim Yoim</strong><br>Send an email to:</p><div class="ml"><a href="mailto:mevasrONLY+subscribe@googlegroups.com">mevasrONLY+subscribe@googlegroups.com</a><button class="btn alt" data-mail="mevasrONLY+subscribe@googlegroups.com">Copy</button></div></details></div></header>
+<header><h1>SH Simchas</h1><button class="btn alt" id="lang"></button><p><span dir="rtl" id="parsha"></span></p><button class="btn dlb" data-ask>Download or print</button></header>
 <nav class="row" id="days" aria-label="Day"></nav>
 <div class="row" id="cats" aria-label="Type of simcha"></div>
 <main><aside>
-<div class="top"><h2 id="lh"></h2><div id="views" hidden></div></div><p class="m">Tap Add by each one you're going to. Your route comes after the list.</p>
+<div class="top"><h2 id="lh"></h2></div><p class="m">Tap Add by each one you're going to. Your route comes after the list.</p>
 <div id="list"></div>
 <div id="ntc"></div>
 <button class="btn alt wide" id="addown">+ Add your own simcha</button>
@@ -124,7 +117,14 @@ header{align-items:center}#lang{margin-inline-start:auto;font-size:15px;padding:
 <button class="btn dlb wide" data-ask>Download or print</button><div id="plan" aria-live="polite"></div></div>
 </aside>
 <div id="mapw"><h2 id="mh">Map</h2><div id="mapbox"><div id="map"></div><div id="credit"><span>Credit: Kol Mevasr</span></div><div id="hint" hidden>Tap the map where you start</div></div></div>
-<footer><span>Credit: Kol Mevasr</span><br><span>Pins show roughly where each address is, usually within a few houses, so go by the house number. Walking times assume a steady pace, about 80 metres a minute. Drive times are estimates on quiet roads. They follow one-way streets, but not closed roads, no-turn signs or parking, so check the live link before you leave. Map data ©</span> <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>. Postcode locations contain OS, Royal Mail and National Statistics data © Crown copyright and database right.</footer></main>
+<footer><div class="src"><p><strong>This page is not a Kol Mevasr project.</strong> <span>It's made separately, with credit to them.</span></p>
+<p>For the most accurate and latest information, join the email list of <bdi><strong>קול מבשר - היום יום</strong></bdi>.</p>
+<p id="det"></p>
+<p><a class="pap" href="https://groups.google.com/g/mevasrhayoim05" target="_blank" rel="noopener">See the original sheets</a></p>
+<details><summary>Join their email list</summary>
+<p><strong>The daily Hayoim Yoim and the Friday Kol Mevasr</strong><br>Send an email to:</p><div class="ml"><a href="mailto:mevasrhayoim05+subscribe@googlegroups.com">mevasrhayoim05+subscribe@googlegroups.com</a><button class="btn alt" data-mail="mevasrhayoim05+subscribe@googlegroups.com">Copy</button></div>
+<p><strong>Only the Kol Mevasr, not the daily Hayoim Yoim</strong><br>Send an email to:</p><div class="ml"><a href="mailto:mevasrONLY+subscribe@googlegroups.com">mevasrONLY+subscribe@googlegroups.com</a><button class="btn alt" data-mail="mevasrONLY+subscribe@googlegroups.com">Copy</button></div></details></div>
+<span>Credit: Kol Mevasr</span><br><span>Pins show roughly where each address is, usually within a few houses, so go by the house number. Walking times assume a steady pace, about 80 metres a minute. Drive times are estimates on quiet roads. They follow one-way streets, but not closed roads, no-turn signs or parking, so check the live link before you leave. Map data ©</span> <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>. Postcode locations contain OS, Royal Mail and National Statistics data © Crown copyright and database right.</footer></main>
 <button id="jump" hidden></button>
 <div id="ask" role="dialog" aria-modal="true" aria-labelledby="ah" hidden><div class="box"><h2 id="ah">Download or print</h2>
 <fieldset id="wh"><legend>What would you like?</legend><label><input type="radio" name="wh" value="all" checked><span>Every simcha<small>the full list for the day</small></span></label><label><input type="radio" name="wh" value="list"><span>My list<small>only the ones I chose, in order, one page</small></span></label><label><input type="radio" name="wh" value="map"><span>My list with map<small>with street directions</small></span></label></fieldset>
@@ -471,9 +471,8 @@ map.setView(LL([1500,1200]),-1);zoomed();all(1);addEventListener('resize',()=>ma
 /* the jump button hides once the route or the map is on the screen */
 if('IntersectionObserver'in self){const V={},o=new IntersectionObserver(L=>{L.forEach(e=>V[e.target.id]=e.isIntersecting);$('jump').style.visibility=V.route||V.mapw?'hidden':''});o.observe($('route'));o.observe($('mapw'))}
 /* viewers: live on the Netlify page, and the last known number on claude.ai */
-{const V=$('views'),show=(a,b)=>{V.textContent=b===undefined?(YI?`${a} מאל געעפנט`:`${a} views`):(YI?`היינט ${a} · אינגאנצן ${b}`:`Today ${a} · All ${b}`);V.hidden=false},N=n=>Number(n).toLocaleString('en-GB');
-if(self.LIVECOUNT){let seen=false;try{seen=localStorage.simchaSeen==NOW.d;localStorage.simchaSeen=NOW.d}catch(e){}const c=k=>fetch(`https://abacus.jasoncameron.dev/${seen?'get':'hit'}/stamfordhillsimchas/${k}`).then(r=>r.ok?r.json():{value:1}).then(j=>j.value);Promise.all([c('day-'+NOW.d),c('all')]).then(([a,b])=>show(N(a),N(b)),()=>{})}
-else if(WEEK.views)show(N(WEEK.views.n))}
+/* count each phone once a day; the number is only for Shmili and is not shown on the page */
+if(self.LIVECOUNT){let seen=false;try{seen=localStorage.simchaSeen==NOW.d;localStorage.simchaSeen=NOW.d}catch(e){}if(!seen)for(const k of['day-'+NOW.d,'all'])fetch('https://abacus.jasoncameron.dev/hit/stamfordhillsimchas/'+k).catch(()=>{})}
 /* a hosted copy that has fallen behind points to the page that updates itself */
 if(self.LIVECOUNT&&NOW.d>WEEK.upto){const a=document.createElement('a');a.className='btn dlb';a.style.margin='0 0 10px';a.href='https://claude.ai/artifact/PujL2RfEnBSiRcTTavREG2'+(YI?'#yi':'');a.textContent=YI?'עפענען די נייעסטע ליסטע':'Open the newest list';$('det').after(a)}
 /* a new version reloads the page: keep the day and a half-filled form */
