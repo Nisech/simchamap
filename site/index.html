@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Stamford Hill Simchas</title>
+<meta name="description" content="This week's simchas in Stamford Hill on a map, with your own driving or walking route.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-180.png">
+<meta name="theme-color" content="#ffffff">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Simchas">
+<style>body{margin:0;font:17px system-ui,sans-serif;color:#17202b;background:#fff}#w{padding:40px 16px;text-align:center}#w button{font:inherit;font-weight:700;min-height:48px;padding:0 20px;border:0;border-radius:10px;background:#1556b8;color:#fff;margin-top:14px}</style></head>
+<body><div id="w" data-own>Loading the map…</div>
+<script data-own>(async()=>{
+/* the page, the streets and the weekly list live on GitHub (Nisech/simchamap), so a new list needs no new deploy here */
+const RAW='https://raw.githubusercontent.com/Nisech/simchamap/main/',CDN='https://cdn.jsdelivr.net/gh/Nisech/simchamap@main/',KEEP='simcha-files';
+const get=async(u,ms,o)=>{const c=new AbortController(),t=setTimeout(()=>c.abort(),ms);try{const r=await fetch(u,{signal:c.signal,...o});if(!r.ok)throw 0;return await r.text()}finally{clearTimeout(t)}};
+const ok={page:t=>t.includes('</html>')&&t.includes('id="list"'),week:t=>t.includes('var WEEK')&&/\}\s*;?\s*$/.test(t),roads:t=>t.includes('var GEO')&&/\}\s*;?\s*$/.test(t)};
+const saved=async n=>{try{const r=await(await caches.open(KEEP)).match('/'+n);return r?await r.text():''}catch(e){return''}};
+const save=async(n,t)=>{try{await(await caches.open(KEEP)).put('/'+n,new Response(t))}catch(e){}};
+/* newest first, then the copy saved on this phone, then the slower second place */
+const load=async(n,k,own)=>{if(k=='roads'){const s=await saved(n);if(s&&ok.roads(s))return s}
+  for(const[u,ms]of k=='roads'?[[CDN+n,9000],[RAW+n,15000]]:[[RAW+n,7000]])try{const t=await get(u,ms);if(ok[k](t)){save(n,t);return t}}catch(e){}
+  const s=await saved(n);if(s&&ok[k](s))return s;
+  try{const t=await get(CDN+n,9000);if(ok[k](t))return t}catch(e){}
+  throw n};
+try{
+  const P=load('page.html','page'),W=load('week.js','week'),p0=await P,rn=(p0.match(/<script src="(roads-[\w-]+\.js)">/)||[])[1],[w,g]=await Promise.all([W,load(rn,'roads')]);
+  const put=(p,n,t)=>p.split('<script src="'+n+'"><\/script>').join('<script>'+t.replace(/<\/script/gi,'<\\/script')+'<\/script>');
+  let p=put(put(p0,rn,g),'week.js',w);
+  if(document.readyState=='loading')await new Promise(r=>addEventListener('DOMContentLoaded',r));
+  /* keep anything Netlify adds to its pages */
+  const x=[...document.querySelectorAll('body>script:not([data-own])')].map(e=>e.outerHTML).join('');
+  const i=p.lastIndexOf('</body>');p=p.slice(0,i)+x+p.slice(i);
+  document.open();document.write(p);document.close();
+}catch(e){const w=document.getElementById('w');if(w){w.innerHTML='The map could not be loaded. Please check your internet and try again.<br><button>Try again</button>';w.querySelector('button').onclick=()=>location.reload()}}
+})()</script></body></html>
