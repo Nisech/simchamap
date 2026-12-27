@@ -5,7 +5,7 @@
    Within one week, only add lines at the end: people's own lists remember the line numbers. */
 var WEEK={
 id:'2026-12-25', /* the Friday this list starts on */
-done:'2026-12-27 20:22', /* London date and time when simchas or notices were last put in or changed, 24-hour clock; the page shows it */
+done:'2026-12-27 20:46', /* London date and time when simchas or notices were last put in or changed, 24-hour clock; the page shows it */
 upto:'2026-12-28', /* the date of the newest sheet that is in here */
 parsha:"פר' ויחי - שמות תשפ\"ז", /* Shabbos's parsha - the next one; the page shows the first until Motzei Shabbos and the second from Sunday */
 views:{n:698,at:'2026-12-27'}, /* how many times the claude.ai page was opened */
@@ -84,7 +84,7 @@ events:[
 ['mon','bris','89 Stamford Hill','וויזניץ',"ר' בערל פאללאק הי\"ו","בן ר' יודא מאיר פאללאק אלעד · חתן הרב נפתלי הערץ שטערן",'10:00','Bris 10:00. Seudah straight after.','די ברית 10:00. די סעודה גלייך נאכדעם.'],
 ['mon','bris','87 Egerton Road','באבוב',"ר' שלו' סימון הי\"ו","בן הרב שלמה סימון · חתן הרב בן ציון מרדכי פרייא",'11:00',"Bris 11:00. Then the seudah at 15 Darenth Road, at his grandfather Harav Avrohom Klein.","די ברית 11:00. דערנאך די סעודה אין 15 Darenth Road, בבית זקינו הרב אברהם קליין."],
 ['mon','shiur','26 Clapton Common','סאטמאר',"שיעור בהל' הנוגעים לנוסע בדרך","ע\"י הגה\"צ ר' משה מנחם ווייס, אב\"ד ור\"מ דסאטמאר",'12:00',"Shiur on the halochos of travelling: tefillah, mikvaos, yichud, kashrus, hotels","תפלה - מקוואות - יחוד - כשרות - האטעל'ס"],
-['mon','shiur','Adath Yisroel Cemetery, Carterhatch Lane, Enfield','ביה"ח ענפיעלד',"מנין לאמירת תהלים","עבור הגה\"צ רבי שמואל בנימין בן שרה לרפו\"ש",'2:30',"Tehillim minyan at the Enfield cemetery, on the yahrzeit, at the kever of his grandfather Hagaon Rav Avrohom Schreiber","היום! י\"ח טבת ביום היא\"צ אצל ציון זקינו הג\"ר אברהם בהג\"ר שלמה זצ\"ל שרייבער נכד מרן הכת\"ס זי\"ע"],
+['mon','shiur','Adath Yisroel Cemetery, Carterhatch Lane, Enfield','ביה"ח ענפיעלד',"מנין לאמירת תהלים","עבור הגה\"צ רבי שמואל בנימין בן שרה לרפו\"ש",'2:30',"Tehillim minyan at the Enfield cemetery, on the yahrzeit, at the kever of his grandfather Hagaon Rav Avrohom Schreiber. Postcode EN1 4BG.","היום! י\"ח טבת ביום היא\"צ אצל ציון זקינו הג\"ר אברהם בהג\"ר שלמה זצ\"ל שרייבער נכד מרן הכת\"ס זי\"ע. פאסטקאוד EN1 4BG."],
 /* add new lines above this one */
 ],
 showads:true, /* the switch for the adverts below: false = they are not shown on the page. Only Shmili decides this; never change it */
