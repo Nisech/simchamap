@@ -46,6 +46,7 @@
 - For an address not used before, find its postcode by a web search, get latitude and longitude from `https://api.postcodes.io/postcodes/<postcode without space>`, and add it to `loc` as `'address':[lat,lng],`. If it can't be found, leave it out of `loc`: the page then puts the pin halfway along that road and says so.
 
 ## Adverts and notices (`ads`)
+- `showads` is the switch. While it is `false` the page doesn't show them. Never change it; still fill in `ads` as below, so that they are ready if it is switched on, and don't report them as being on the page.
 - Put in every advert and notice of the DAILY sheet that has no simcha in it: the box מעלדונגען and the chesed or volunteer notices (such as ועושה חסד). They are for the date printed on that sheet, and show on that day only.
 - One line each, in the order of the sheet: `['date','name in English ~ name in Yiddish','English','Yiddish exactly as printed','phone / second phone']`. If the name is in English on the sheet, give only that name.
 - The Yiddish is word for word as printed, with its prices, hours and conditions. The English is a plain translation that leaves out no condition (cash only, except hats, until 7:00). Never improve an offer or add anything.
