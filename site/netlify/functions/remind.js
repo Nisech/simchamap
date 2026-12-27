@@ -8,6 +8,6 @@ exports.handler = async e => {
   const st = new Date(Date.UTC(m[1], m[2] - 1, m[3], m[4], m[5])), z = d => d.toISOString().replace(/[-:]|\.\d+/g, '');
   const n = clean(q.n, 160) || 'Simcha', l = clean(q.l, 160), i = clean(q.i, 300);
   let h = 0; for (const c of n + q.s) h = (h * 31 + c.charCodeAt(0)) >>> 0;
-  const L = ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//Stamford Hill Simchas//EN', 'METHOD:PUBLISH', 'BEGIN:VEVENT', `UID:${q.s}-${h}@simchamap`, 'DTSTAMP:' + z(new Date()), 'DTSTART:' + z(st), 'DTEND:' + z(new Date(+st + 36e5)), 'SUMMARY:' + esc(n), l && 'LOCATION:' + esc(l), i && 'DESCRIPTION:' + esc(i), 'BEGIN:VALARM', 'ACTION:DISPLAY', `TRIGGER:-PT${mins}M`, 'DESCRIPTION:' + esc(n), 'END:VALARM', 'END:VEVENT', 'END:VCALENDAR'].filter(Boolean);
+  const L = ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//SH Simchas//EN', 'METHOD:PUBLISH', 'BEGIN:VEVENT', `UID:${q.s}-${h}@simchamap`, 'DTSTAMP:' + z(new Date()), 'DTSTART:' + z(st), 'DTEND:' + z(new Date(+st + 36e5)), 'SUMMARY:' + esc(n), l && 'LOCATION:' + esc(l), i && 'DESCRIPTION:' + esc(i), 'BEGIN:VALARM', 'ACTION:DISPLAY', `TRIGGER:-PT${mins}M`, 'DESCRIPTION:' + esc(n), 'END:VALARM', 'END:VEVENT', 'END:VCALENDAR'].filter(Boolean);
   return { statusCode: 200, headers: { 'Content-Type': 'text/calendar; charset=utf-8', 'Content-Disposition': 'inline; filename="simcha.ics"', 'Cache-Control': 'no-store' }, body: L.map(fold).join('\r\n') + '\r\n' };
 };

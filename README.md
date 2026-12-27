@@ -1,6 +1,6 @@
-# Stamford Hill Simchas
+# SH Simchas
 
-The files behind the map at https://simchamap.netlify.app
+The files behind the map at https://shsimchas.netlify.app
 
 - `week.js`: this week's list of simchas. This is the only file that changes from day to day.
 - `page.html`: the page itself.
