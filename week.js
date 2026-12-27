@@ -5,12 +5,13 @@
    Within one week, only add lines at the end: people's own lists remember the line numbers. */
 var WEEK={
 id:'2026-12-25', /* the Friday this list starts on */
-done:'2026-12-27 20:46', /* London date and time when simchas or notices were last put in or changed, 24-hour clock; the page shows it */
+done:'2026-12-27 20:53', /* London date and time when simchas or notices were last put in or changed, 24-hour clock; the page shows it */
 upto:'2026-12-28', /* the date of the newest sheet that is in here */
 parsha:"פר' ויחי - שמות תשפ\"ז", /* Shabbos's parsha - the next one; the page shows the first until Motzei Shabbos and the second from Sunday */
 views:{n:698,at:'2026-12-27'}, /* how many times the claude.ai page was opened */
 /* addresses that are new to the map: 'address':[latitude,longitude] */
 loc:{
+'Adath Yisroel Cemetery, Carterhatch Lane, Enfield':[51.663569,-0.067578], /* EN1 4BG */
 },
 events:[
 ['fri','zachor','82 Fairholt Road','בבית זקינו הגאון ראש ישיבה הרמה שליט"א',"ר' אברהם ארי' אייז הי\"ו","בן הרב יעקב אייז (בעק) ציריך · חתן הרב יצחק שלעזינגער (בלוי)"],

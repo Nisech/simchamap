@@ -46,6 +46,7 @@
 - In English, number and full road name, spelt as on the map ("St Kilda's Road", "Clapton Common").
 - Yesodey Hatorah is 'Yesodey Hatorah, Egerton Road'; Belz hall (Yismach Moshe) is 'Belz Terrace'; Bobov hall '90 Egerton Road'; The Venue '93 Stamford Hill'; The Heritage '2 Amhurst Park'; Aden Hall '127 Clapton Common'; Pardes Banqueting '26 Lampard Grove'; Continental '117 Stamford Hill'; Malchus Suite '53 Oldhill Street'; 'Meridian Grand'; 'The Decorium'; 'Marcus Samuel Hall'.
 - For an address not used before, find its postcode by a web search, get latitude and longitude from `https://api.postcodes.io/postcodes/<postcode without space>`, and add it to `loc` as `'address':[lat,lng],`. If it can't be found, leave it out of `loc`: the page then puts the pin halfway along that road and says so.
+- The map covers all of London: every street in Stamford Hill and around it, Enfield, Golders Green, Hendon, Finchley and Edgware, and the main roads everywhere else. Every address in London must get a pin. For an address outside Stamford Hill, write the area too ("12 Example Road, Edgware") and ALWAYS put it in `loc`, because the same road name can be in more than one place. If no postcode can be found for it, or it is on a small street outside those areas, still put in the simcha, and tell Shmili.
 
 ## Adverts and notices (`ads`)
 - `showads` is the switch. While it is `false` the page doesn't show them. Never change it; still fill in `ads` as below, so that they are ready if it is switched on, and don't report them as being on the page.
