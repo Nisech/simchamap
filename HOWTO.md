@@ -26,7 +26,7 @@
 ## Types
 - sholom zochor = 'fri' zachor; kiddush = 'shab' kiddush; aufruf = 'shab' aufruf; sheva brochos on Friday and Shabbos = same day field as the older lines of that type; plus bris, bar, tenoim, pidyon, wedding.
 - 'event' = any dinner, reception, mesiba, hilula seudah, l'chaim, melave malka or gathering.
-- 'shiur' = shown last as Miscellaneous: shiurim, Tehillim minyanim and anything else with an address.
+- 'shiur' = shown as Miscellaneous, in its place by the clock and before the evening simchas: shiurim, Tehillim minyanim and anything else with an address.
 - A simcha on the Friday morning after this list is 'fr2'.
 
 ## Names
