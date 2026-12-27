@@ -1,0 +1,10 @@
+# Stamford Hill Simchas
+
+The files behind the map at https://simchamap.netlify.app
+
+- `week.js`: this week's list of simchas. This is the only file that changes from day to day.
+- `page.html`: the page itself.
+- `roads-1.js`: the street map. Map data © OpenStreetMap contributors, available under the [Open Database License](https://opendatacommons.org/licenses/odbl/).
+- `check.js`: checks the list (`node check.js week.js`).
+
+Credit: Kol Mevasr. This is not a Kol Mevasr project.
