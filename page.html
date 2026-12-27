@@ -197,7 +197,7 @@ const tx=(x,t,X,Yy,line)=>{t=Y(String(t));const m=x.getTransform(),f=line?'strok
 const BACK='#ff4d00';
 const MPP=0.9334, PACE=80, DRIVE=290;
 const DAYS=[['fri','Friday night'],['shab','Shabbos day'],['mot','Motzei Shabbos'],['sun','Sunday'],['mon','Monday'],['tue','Tuesday'],['wed','Wednesday'],['thu','Thursday'],['fr2','Friday']];
-const CATS={zachor:['#1f6feb','שלום זכר','Sholom zochor'],kiddush:['#e8459a','קידוש','Kiddush'],aufruf:['#e07b00','אויפרוף','Aufruf'],sheva:['#7c3aed','שבע ברכות','Sheva brochos'],bris:['#0b8a80','ברית מילה','Bris'],bar:['#2e8b3d','בר מצוה','Bar mitzvah'],tenoim:['#b3261e','תנאים','Tenoim'],pidyon:['#7a6a00','פדיון הבן','Pidyon haben'],wedding:['#334155','חתונה','Wedding'],event:['#be185d','מסיבות און סעודות','Dinners and events'],shiur:['#0369a1','פארשידנס','Miscellaneous'],own:['#6d4c41','','Added by me']};
+const CATS={zachor:['#1f6feb','שלום זכר','Sholom zochor'],kiddush:['#e8459a','קידוש','Kiddush'],aufruf:['#e07b00','אויפרוף','Aufruf'],sheva:['#7c3aed','שבע ברכות','Sheva brochos'],bris:['#0b8a80','ברית מילה','Bris'],pidyon:['#7a6a00','פדיון הבן','Pidyon haben'],bar:['#2e8b3d','בר מצוה','Bar mitzvah'],tenoim:['#b3261e','תנאים','Tenoim'],wedding:['#334155','חתונה','Wedding'],event:['#be185d','מסיבות און סעודות','Dinners and events'],shiur:['#0369a1','פארשידנס','Miscellaneous'],own:['#6d4c41','','Added by me']};
 const $=i=>document.getElementById(i), esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
 if(YI){DAYS.forEach((d,i)=>d[1]=['ליל שבת','שבת בייטאג','מוצאי שבת','זונטאג','מאנטאג','דינסטאג','מיטוואך','דאנערשטאג','פרייטאג'][i]);for(const k in CATS)CATS[k]=[CATS[k][0],'',CATS[k][1]||'צוגעלייגט פון מיר']}
 /* put each address on the map: known, given in week.js, or halfway along its road */
@@ -221,14 +221,16 @@ const ads=()=>{const A=st.day=='mot'||!WEEK.showads?[]:(WEEK.ads||[]).filter(a=>
 const holy=()=>st.day=='fri'||st.day=='shab', car=()=>!holy()&&st.car;
 const CO=Object.keys(CATS),today=()=>ev.filter(e=>e.slots.includes(st.day)&&!over(e,st.day)).sort((a,b)=>CO.indexOf(a.c)-CO.indexOf(b.c)||clk(a)-clk(b));
 /* minutes after midnight: weddings, tenoim and dinners are in the evening, the rest are in the evening only before 7; no time goes last */
-const clk=e=>{const x=String(e.t).match(/^(\d+)[:.](\d+)\s*(am|pm)?/i);if(!x)return 9999;const h=+x[1],p=x[3]?/p/i.test(x[3]):h<7||['wedding','tenoim','event','sheva'].includes(e.c);return(h<12&&p?h+12:h==12&&x[3]&&!p?0:h)*60+ +x[2]};
+/* the paper follows the day: bris in the morning, pidyon midday, then afternoon, then the evening: shiur, bar mitzvah, tenoim, wedding. So a bar mitzvah at 10:00 is at night */
+const clk=e=>{const x=String(e.t).match(/^(\d+)[:.](\d+)[\s\u200e]*(am|pm)?/i);if(!x)return 9999;const h=+x[1],p=x[3]?/p/i.test(x[3]):h<7||['bar','wedding','tenoim','event','sheva'].includes(e.c);return(h<12&&p?h+12:h==12&&x[3]&&!p?0:h)*60+ +x[2]};
+ev.forEach(e=>{if(e.own)return;const x=String(e.t||'').match(/^(\d+[:.]\d+)\s*(am|pm)?$/i);if(x)e.t=x[1]+'\u200e '+(clk(e)<720?'am':'pm')});
 /* what has already been comes off by itself, and the map opens on today (London time) */
 const DATE={};{const t=Date.parse(WEEK.id+'T12:00Z');['fri','shab','sun','mon','tue','wed','thu','fr2'].forEach((d,i)=>DATE[d]=new Date(t+i*864e5).toISOString().slice(0,10));DATE.mot=DATE.shab}
 if(!ev.some(e=>e.slots.includes('fr2')))DAYS.pop();
 const clock=()=>{const p={};new Intl.DateTimeFormat('en-GB',{timeZone:'Europe/London',year:'numeric',month:'2-digit',day:'2-digit',hour:'2-digit',minute:'2-digit',hourCycle:'h23'}).formatToParts(new Date()).forEach(q=>p[q.type]=q.value);return{d:p.year+'-'+p.month+'-'+p.day,m:p.hour*60+ +p.minute}};
 const NOW=clock(),past=d=>DATE[d]<NOW.d||(d=='shab'&&DATE.shab==NOW.d&&NOW.m>=17*60);
 /* daytime simchas also come off three hours after they start */
-const over=(e,d)=>past(d)||(!e.own&&['bris','bar','pidyon','shiur'].includes(e.c)&&DATE[d]==NOW.d&&(t=>{const x=t.match(/^(\d+):(\d+)\s*(pm)?/);if(!x)return false;const h=+x[1];if(e.c=='shiur'&&h>6&&h<12&&!x[3])return false;return NOW.m>(h<7||x[3]&&h<12?h+12:h)*60+ +x[2]+180})(e.t));
+const over=(e,d)=>past(d)||(!e.own&&['bris','bar','pidyon','shiur'].includes(e.c)&&DATE[d]==NOW.d&&clk(e)<9999&&NOW.m>clk(e)+180);
 const DONE=DAYS.every(d=>past(d[0]));
 if(DONE)DAYS.splice(0,DAYS.length-1);else for(let i=DAYS.length-1;i>=0;i--)if(past(DAYS[i][0]))DAYS.splice(i,1);
 for(const d in st.sel)st.sel[d]=past(d)?[]:st.sel[d].filter(i=>ev[i]&&!over(ev[i],d));
@@ -422,7 +424,7 @@ async function allSheet(){const c=document.createElement('canvas');c.width=W*Q;c
   const D=today(),cw=525;stamp(x);put('SH Simchas',70,86,F(25,500),'#5a6572');put(DAYS.find(d=>d[0]==st.day)[1]+': all simchas',70,146,F(54,800));
   const items=[];for(const k in CATS){const A=D.filter(e=>e.c==k);A.forEach((e,i)=>items.push({k:i?null:k,e}))}
   const block=({k,e},s,X,y,draw)=>{const y0=y;if(k){y+=40*s;if(draw){x.fillStyle=CATS[k][0];x.fillRect(X,y-28*s,cw,38*s);x.font=F(25*s,700);const T=CATS[k][2]+'  '+CATS[k][1];put(x.measureText(T).width>cw-24*s?CATS[k][2]:T,X+12*s,y,F(25*s,700),'#fff')}y+=16*s}
-    const go=(t,f,h,col)=>{x.font=f;wrap(t,cw-(col=='T'&&e.t?95*s:0)).forEach(l=>{y+=h;draw&&put(l,X,y,f,col=='T'?'#17202b':col)})},yt=y+31*s;
+    const go=(t,f,h,col)=>{x.font=f;wrap(t,cw-(col=='T'&&e.t?140*s:0)).forEach(l=>{y+=h;draw&&put(l,X,y,f,col=='T'?'#17202b':col)})},yt=y+31*s;
     (two(e)?sides(e).map(q=>q.join(': ')):[e.n]).forEach((t,i)=>go(t,F(24*s,700),31*s,i?'#17202b':'T'));if(draw&&e.t)put(e.t,X+cw,yt,F(25*s,700),'#17202b','right');
     fam(e)&&fam(e).split('\n').forEach(t=>go(t,F(18.500*s),24*s,'#5a6572'));if(e.note)go(e.note,F(18*s),24*s,'#8a4b00');if(e.loc&&!e.loc.startsWith('Yesodey'))go(e.v,F(19*s),25*s,'#3d4753');go(e.loc||e.v,F(21*s,500),28*s,'#17202b');y+=9*s;if(draw){x.strokeStyle='#dfe3e8';x.lineWidth=1.500;x.beginPath();x.moveTo(X,y);x.lineTo(X+cw,y);x.stroke()}y+=5*s;return y-y0};
   const top=185,end=HH-75,flow=(s,draw)=>{let col=0,y=top;for(const it of items){let h=block(it,s,0,0);if(y+h>end){col++;y=top;if(col>1)return false}block(it,s,70+col*575,y,draw);y+=h}return true};

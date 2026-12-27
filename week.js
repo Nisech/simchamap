@@ -5,7 +5,7 @@
    Within one week, only add lines at the end: people's own lists remember the line numbers. */
 var WEEK={
 id:'2026-12-25', /* the Friday this list starts on */
-done:'2026-12-27 02:27', /* London date and time when simchas or notices were last put in or changed, 24-hour clock; the page shows it */
+done:'2026-12-27 17:57', /* London date and time when simchas or notices were last put in or changed, 24-hour clock; the page shows it */
 upto:'2026-12-27', /* the date of the newest sheet that is in here */
 parsha:"פר' ויחי - שמות תשפ\"ז", /* Shabbos's parsha - the next one; the page shows the first until Motzei Shabbos and the second from Sunday */
 views:{n:698,at:'2026-12-27'}, /* how many times the claude.ai page was opened */
@@ -79,7 +79,7 @@ events:[
 ['thu','event',"42 St Kilda's Road",'בית שלו\' שאץ',"סעודת הילולא של כ\"ק רבינו הגה\"ק מ'שאץ זי\"ע","דבר ההילולא: הרב משה מנחם ווייס, אב\"ד סאטמאר · נואם הכבוד: אדמו\"ר מ'ליזענסק, ארה\"ב",'8:30',"Hilula dinner (seudas hilula) of the Shotzer Rebbe, Thursday evening","דאנערשטאג ביינאכט, אור ליום כ\"ב טבת"],
 ['sun mon tue wed thu','shiur','86 Cazenove Road','סאטמאר',"שיעור בהלכות טבילת כלים","ע\"י הרה\"ג ר' פלטיאל שווארטץ, מו\"ץ בבית הוראה דקיט\"ל",'3:40',"Shiur on Tevilas Keilim, every day 3:40 to 4:30","יעדן טאג פון 3:40 ביז 4:30"],
 ['sun','shiur','26 Clapton Common','סאטמאר',"שיעור בהלכות הנוגעים בבני'","ע\"י הרה\"ג ר' מרדכי אייזנער, דומ\"ץ בהתאקה\"ח",'12:00',"Shiur on the halochos of construction","הלכות וועגן בויען (Construction)"],
-['sun','shiur','57 Bethune Road','סאטמאר 57',"שיעור כללי ביו\"ד ח\"ב","ע\"י הרה\"ג ר' יואל שטיין",'9:00'],
+['sun','shiur','57 Bethune Road','סאטמאר 57',"שיעור כללי ביו\"ד ח\"ב","ע\"י הרה\"ג ר' יואל שטיין",'9:00 pm'],
 ['sun','shiur','45 Heathland Road',"ביהמ\"ד פינטער'ס","מנין תהלים - שובו בנים שובבי\"ם","יעדן זונטאג אין שובבי\"ם",'2:30',"Tehillim minyan, this week 2:30 to 4:30","די וואך פון 2:30 ביז 4:30"],
 /* add new lines above this one */
 ],

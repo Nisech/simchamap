@@ -36,7 +36,9 @@
 - Aufruf lines have their own layout with `\n`: copy the layout of an older aufruf line.
 
 ## Times and notes
-- Times are like 6:30 (add " pm" only for evening shiurim from 7 to 11).
+- The daily paper (היום יום) is printed in the order of the day: bris in the morning, pidyon haben at midday, Tehillim and other things in the afternoon, then the evening: shiur, bar mitzvah, tenoim, chasuna. Use the place on the paper to tell morning from evening. A shiur printed after the midday or afternoon events, just before the evening simchas, is in the EVENING: its 9:00 is 9:00 pm.
+- Write times like 6:30. The page works out am or pm by itself for a bris (morning) and for bar mitzvah, tenoim, weddings, sheva brochos and events (evening), and takes 1:00 to 6:59 as afternoon. For anything else that is different, write it out, like `9:00 pm` for an evening shiur or `11:00 am` for a morning event.
+- People mostly come to tenoim and weddings after 10 pm; the printed times are for those who come early, and the chuppah is for the family. Copy the printed times all the same.
 - Notes: English in field 8, Yiddish in field 9. Give both.
 - For a wedding with more times write them exactly in this way, because the reminder buttons read them: `Reception (kabolas ponim) 5:00, chuppah 6:00, simchas chosson v'kallah 10:00` and `קבלת פנים 5:00, חופה 6:00, שמחת חתן וכלה 10:00`.
 
