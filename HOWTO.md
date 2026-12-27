@@ -1,0 +1,43 @@
+# How week.js is filled in
+
+`week.js` is the only file that changes from day to day. The comment at its top explains each field, and the existing lines show the style: follow them closely.
+
+## A daily sheet (היום יום), same week
+- Add new lines at the END of `events` only, above "add new lines above this one". Never delete or reorder lines, because people's saved lists use the line numbers.
+- If the simcha is already there (same day, address and family), improve that line in place: fuller names, time, place. For a cancelled one, set its day field to `''`.
+- Set `upto` to the sheet's date.
+
+## The Friday list (קול מבשר), new week
+- Replace all the events with those of the new list, and set `id` and `upto` to that Friday's date. Include the calendar of the coming week printed at the back.
+- Set `parsha` to that Shabbos's parsha, " - ", the next parsha and the year, exactly like `פר' שמות - וארא תשפ"ז` (the page shows the first until Motzei Shabbos and the second from Sunday). Write a double parsha without spaces round its hyphen.
+- Keep what is in `loc`. Take out adverts dated before that Friday.
+
+## Types
+- sholom zochor = 'fri' zachor; kiddush = 'shab' kiddush; aufruf = 'shab' aufruf; sheva brochos on Friday and Shabbos = same day field as the older lines of that type; plus bris, bar, tenoim, pidyon, wedding.
+- 'event' = any dinner, reception, mesiba, hilula seudah, l'chaim, melave malka or gathering.
+- 'shiur' = shown last as Miscellaneous: shiurim, Tehillim minyanim and anything else with an address.
+- A simcha on the Friday morning after this list is 'fr2'.
+
+## Names
+- Copy Yiddish and Hebrew names exactly as printed.
+- Weddings, tenoim and sheva brochos are "chassan's father ~ kallah's father". Family details start with `החתן ... ני"ו` when the sheet gives his name, then " · ", then the maiden names in brackets as "x ~ y".
+- For zachor, kiddush, bris and pidyon the details are `בן ... · חתן ...`.
+- Aufruf lines have their own layout with `\n`: copy the layout of an older aufruf line.
+
+## Times and notes
+- Times are like 6:30 (add " pm" only for evening shiurim from 7 to 11).
+- Notes: English in field 8, Yiddish in field 9. Give both.
+- For a wedding with more times write them exactly in this way, because the reminder buttons read them: `Reception (kabolas ponim) 5:00, chuppah 6:00, simchas chosson v'kallah 10:00` and `קבלת פנים 5:00, חופה 6:00, שמחת חתן וכלה 10:00`.
+
+## Addresses
+- In English, number and full road name, spelt as on the map ("St Kilda's Road", "Clapton Common").
+- Yesodey Hatorah is 'Yesodey Hatorah, Egerton Road'; Belz hall (Yismach Moshe) is 'Belz Terrace'; Bobov hall '90 Egerton Road'; The Venue '93 Stamford Hill'; The Heritage '2 Amhurst Park'; Aden Hall '127 Clapton Common'; Pardes Banqueting '26 Lampard Grove'; Continental '117 Stamford Hill'; Malchus Suite '53 Oldhill Street'; 'Meridian Grand'; 'The Decorium'; 'Marcus Samuel Hall'.
+- For an address not used before, find its postcode by a web search, get latitude and longitude from `https://api.postcodes.io/postcodes/<postcode without space>`, and add it to `loc` as `'address':[lat,lng],`. If it can't be found, leave it out of `loc`: the page then puts the pin halfway along that road and says so.
+
+## Adverts and notices (`ads`)
+- Put in every advert and notice of the DAILY sheet that has no simcha in it: the box מעלדונגען and the chesed or volunteer notices (such as ועושה חסד). They are for the date printed on that sheet, and show on that day only.
+- One line each, in the order of the sheet: `['date','name in English ~ name in Yiddish','English','Yiddish exactly as printed','phone / second phone']`. If the name is in English on the sheet, give only that name.
+- The Yiddish is word for word as printed, with its prices, hours and conditions. The English is a plain translation that leaves out no condition (cash only, except hats, until 7:00). Never improve an offer or add anything.
+- Phones exactly as printed, like `020-8806-0070` or `8442-7455` (the page adds the 020 itself). Check every digit twice against the picture. If a digit isn't clear, leave the number out.
+- Don't repeat in `ads` a shiur or event that is already in `events`. Leave out Kol Mevasr's own phone, bank and contact lines, the zmanim, the hilula list, shidduchim and Ateres Zkeinim.
+- Remove adverts whose date is past.

@@ -81,4 +81,15 @@ events:[
 ['sun','shiur','57 Bethune Road','סאטמאר 57',"שיעור כללי ביו\"ד ח\"ב","ע\"י הרה\"ג ר' יואל שטיין",'9:00'],
 ['sun','shiur','45 Heathland Road',"ביהמ\"ד פינטער'ס","מנין תהלים - שובו בנים שובבי\"ם","יעדן זונטאג אין שובבי\"ם",'2:30',"Tehillim minyan, this week 2:30 to 4:30","די וואך פון 2:30 ביז 4:30"],
 /* add new lines above this one */
+],
+/* adverts and notices from the daily sheet, shown under the simchas on that date only:
+   ['date','name in English ~ name in Yiddish (or one name)','English','Yiddish exactly as printed','phone / second phone'] */
+ads:[
+['2026-12-27','Lee Avenue','Winter sale! 20% off everything in the shop except hats if you pay cash, 10% off by card. Buy now while the choice is still big. Open today until 7:00.','ווינטער סעיל! אלעס אין געשעפט (אויסער "הוטן") 20% אראפ [באצאהלט מיט מזומן] [מיט קארד 10% אראפ] ~ קויפט יעצט ווען די אויסוואהל איז נאך גרויס! אפן היינט ביז 7:00','020-8806-0070'],
+['2026-12-27','Satmar Meat Shop ~ סאטמאר פלייש געשעפט','Every Sunday, 15% discount on fresh raw meat.','יעדן זונטאג 15% דיסקאונט אויף פרישע רויע פלייש','8442-7455'],
+['2026-12-27','Ayin hora, by pouring lead ~ שפרעכט אפ עין הרע','With Harav Menachem Mendel Grinfeld.','שפרעכט אפ עין הרע דאהי דורך גיסן בליי, ביי: הרב מנחם מענדל גרינפעלד','07779-800-258'],
+['2026-12-27','Grill On The Hill','Open every day from 11:30 in the morning until 11:30 at night.','איז אפן יעדן טאג פון 11:30am אינדערפרי ביז 11:30pm ביינאכט','020-3601-6636'],
+['2026-12-27','Drinks4U','We deliver all kinds of water and sweet drinks.','מיר דעליווערן אלערליי וואסער און זיסע טרינקן','020-8050-5794 / 07471-560-018'],
+['2026-12-27','Chesed, volunteer hospital transport ~ "חסד" · Volunteer Hospital Transport','Drivers wanted, to keep up with all the chesed calls. If you can free up certain hours in the day or week, do a chesed and call.','מיר זיכן דרייווער\'ס צו קענען נאכקומען די אלע חסד קאלס, אויב קענט איר זיך פריי מאכן געוויסע שעות במשך די טאג / וואך, מאכט א "חסד" און רופט','8806-1000'],
+/* add new adverts above this one */
 ]};
