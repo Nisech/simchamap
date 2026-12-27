@@ -2,6 +2,17 @@
 
 `week.js` is the only file that changes from day to day. The comment at its top explains each field, and the existing lines show the style: follow them closely.
 
+## Which paper is which
+- The papers are posted at https://groups.google.com/g/mevasrhayoim05 (and come by email). The date is printed at the bottom of every page.
+- Subject with SUN, MON, TUE, WED or THU, like "B071 SUN, Shemois 5787": the daily paper for that day.
+- Subject with "Fri", like "Y24 G14 Fri Vayechi 5787": the Friday paper, with the Shabbos simchas and a short list for the coming week.
+- Subject with "Fri" and "Beis Hamedresh Edition": the second Friday paper. The entries marked with a star (*) are new since the first one: add them, or correct what changed.
+- "Printing Layout" is the same Friday paper, laid out for printing.
+- A post can start with "Events reminder": it repeats simchas that were already printed. Use it only to check.
+
+## The time of the update
+- Whenever simchas or notices are put in or changed, set `done` to the London date and time of that moment, like `2026-12-27 17:58`. Don't touch it when only `views` changes.
+
 ## A daily sheet (היום יום), same week
 - Add new lines at the END of `events` only, above "add new lines above this one". Never delete or reorder lines, because people's saved lists use the line numbers.
 - If the simcha is already there (same day, address and family), improve that line in place: fuller names, time, place. For a cancelled one, set its day field to `''`.

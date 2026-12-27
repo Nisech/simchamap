@@ -5,9 +5,10 @@
    Within one week, only add lines at the end: people's own lists remember the line numbers. */
 var WEEK={
 id:'2026-12-25', /* the Friday this list starts on */
+done:'2026-12-27 02:27', /* London date and time when simchas or notices were last put in or changed, 24-hour clock; the page shows it */
 upto:'2026-12-27', /* the date of the newest sheet that is in here */
 parsha:"פר' ויחי - שמות תשפ\"ז", /* Shabbos's parsha - the next one; the page shows the first until Motzei Shabbos and the second from Sunday */
-views:{n:683,at:'2026-12-27'}, /* how many times the claude.ai page was opened */
+views:{n:698,at:'2026-12-27'}, /* how many times the claude.ai page was opened */
 /* addresses that are new to the map: 'address':[latitude,longitude] */
 loc:{
 },
