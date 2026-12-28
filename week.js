@@ -5,13 +5,14 @@
    Within one week, only add lines at the end: people's own lists remember the line numbers. */
 var WEEK={
 id:'2026-12-25', /* the Friday this list starts on */
-done:'2026-12-27 20:53', /* London date and time when simchas or notices were last put in or changed, 24-hour clock; the page shows it */
-upto:'2026-12-28', /* the date of the newest sheet that is in here */
+done:'2026-12-28 20:40', /* London date and time when simchas or notices were last put in or changed, 24-hour clock; the page shows it */
+upto:'2026-12-29', /* the date of the newest sheet that is in here */
 parsha:"פר' ויחי - שמות תשפ\"ז", /* Shabbos's parsha - the next one; the page shows the first until Motzei Shabbos and the second from Sunday */
 views:{n:698,at:'2026-12-27'}, /* how many times the claude.ai page was opened */
 /* addresses that are new to the map: 'address':[latitude,longitude] */
 loc:{
 'Adath Yisroel Cemetery, Carterhatch Lane, Enfield':[51.663569,-0.067578], /* EN1 4BG */
+'99 Clapton Common':[51.572224,-0.069276], /* E5 9AB */
 },
 events:[
 ['fri','zachor','82 Fairholt Road','בבית זקינו הגאון ראש ישיבה הרמה שליט"א',"ר' אברהם ארי' אייז הי\"ו","בן הרב יעקב אייז (בעק) ציריך · חתן הרב יצחק שלעזינגער (בלוי)"],
@@ -67,9 +68,9 @@ events:[
 ['mon','bris',"49 St Kilda's Road",'בעלזא',"ר' בערל קאהן הי\"ו","בן ר' יעקב אלימלך קאהן ז\"ל אנטווערפען · חתן ר' יעקב שלמה גראס",'8:30','Shacharis 8:30, then the bris','שחרית 8:30, דערנאך די ברית'],
 ['mon','wedding','Yesodey Hatorah, Egerton Road','Yesodey Hatorah N16 6UB',"ר' דוד ב\"ר דניאל שפיטצער (מאנטשעסטער) ~ ר' דוד אליעזר בארד","החתן שניאור חיים הכהן ני\"ו · רפאפורט ~ מענצער",'6:30',"Reception (kabolas ponim) 5:45, chuppah 6:30","קבלת פנים 5:45, חופה 6:30"],
 ['mon','wedding','Belz Terrace','ישמח משה, בעלזא E5 9SN',"ר' משה יצחק פראנצויז (ציריך) ~ ר' אלכסנדר קליין","החתן יעקב הכהן ני\"ו · מענדלאוויטש ~ לערנער",'6:30',"Reception (kabolas ponim) 5:45, chuppah 6:30","קבלת פנים 5:45, חופה 6:30"],
-['tue','tenoim','117 Stamford Hill','Continental',"ר\"י בערגער (אנטווערפען) ~ ר\"ש בארד",'','8:30'],
-['tue','wedding','Yesodey Hatorah, Egerton Road','Yesodey Hatorah N16 6UB',"ר\"ב ג-אטטעסמאן ~ ר\"ה שרייבער","גראסבערגער ~ בערגער",'6:30'],
-['tue','wedding','Belz Terrace','ישמח משה, בעלזא E5 9SN',"רא\"א זילבערמאן (מאנטריאל) ~ רי\"ה פריעדמאן","לעבל ~ גוטמאן",'6:30','Reception (kabolas ponim) 5:45, chuppah 6:30, simchas chosson v\'kallah 10:00','קבלת פנים 5:45, חופה 6:30, שמחת חתן וכלה 10:00'],
+['tue','tenoim','117 Stamford Hill','Continental',"ר' יודל י. צבי בערגער (אנטווערפען) ~ הרב שמשון בארד","החתן פינחס ני\"ו · פריעדמאן ~ כ\"ץ",'8:30'],
+['tue','wedding','Yesodey Hatorah, Egerton Road','Yesodey Hatorah N16 6UB',"ר' בערל ג-אטטעסמאן ~ ר' הערשל שרייבער","החתן עמרם יוסף ני\"ו · גראסבערגער ~ בערגער",'6:30','Reception (kabolas ponim) 5:45, chuppah 6:30','קבלת פנים 5:45, חופה 6:30'],
+['tue','wedding','Belz Terrace','ישמח משה, בעלזא E5 9SN',"ר' יוסף צבי זילבערמאן (מאנטריאל) ~ ר' יושע העשיל פריעדמאן","החתן אהרן אלימלך הלוי ני\"ו · לעבל ~ גוטמאן",'6:30','Reception (kabolas ponim) 5:45, chuppah 6:30, simchas chosson v\'kallah 10:00','קבלת פנים 5:45, חופה 6:30, שמחת חתן וכלה 10:00'],
 ['wed','bar','45 Moundfield Road','ביאלא שמחה זאל',"ר' חיים יונתן געווירץ (קלאפהאלץ) הי\"ו","בנו הב' נתן ני\"ו",'10:00'],
 ['wed','wedding','Belz Terrace','ישמח משה, בעלזא E5 9SN',"רא\"י וואלטער (מאנ.) ~ רא\"י וויינבערגער","אייזנבאך ~ אבעלעס",'6:30'],
 ['wed','wedding','Yesodey Hatorah, Egerton Road','Yesodey Hatorah N16 6UB',"רי\"י ראבינאוויטש (ירושת\"ו) ~ רמ\"ד יוסט","מרגליות ~ שטערן",'7:15'],
@@ -86,20 +87,24 @@ events:[
 ['mon','bris','87 Egerton Road','באבוב',"ר' שלו' סימון הי\"ו","בן הרב שלמה סימון · חתן הרב בן ציון מרדכי פרייא",'11:00',"Bris 11:00. Then the seudah at 15 Darenth Road, at his grandfather Harav Avrohom Klein.","די ברית 11:00. דערנאך די סעודה אין 15 Darenth Road, בבית זקינו הרב אברהם קליין."],
 ['mon','shiur','26 Clapton Common','סאטמאר',"שיעור בהל' הנוגעים לנוסע בדרך","ע\"י הגה\"צ ר' משה מנחם ווייס, אב\"ד ור\"מ דסאטמאר",'12:00',"Shiur on the halochos of travelling: tefillah, mikvaos, yichud, kashrus, hotels","תפלה - מקוואות - יחוד - כשרות - האטעל'ס"],
 ['mon','shiur','Adath Yisroel Cemetery, Carterhatch Lane, Enfield','ביה"ח ענפיעלד',"מנין לאמירת תהלים","עבור הגה\"צ רבי שמואל בנימין בן שרה לרפו\"ש",'2:30',"Tehillim minyan at the Enfield cemetery, on the yahrzeit, at the kever of his grandfather Hagaon Rav Avrohom Schreiber. Postcode EN1 4BG.","היום! י\"ח טבת ביום היא\"צ אצל ציון זקינו הג\"ר אברהם בהג\"ר שלמה זצ\"ל שרייבער נכד מרן הכת\"ס זי\"ע. פאסטקאוד EN1 4BG."],
+['tue','bris','86 Cazenove Road','סאטמאר',"הרב יעקב ברוך ליכטענשטיין שליט\"א","בן ר' ישראל יודא ליכטענשטיין וויען · חתן הרב אלימלך קרויס",'9:50',"Bris 9:50. Then the seudah at 1:30 at 36 Cranwich Road, at his father-in-law.","די ברית 9:50. דערנאך די סעודה 1:30 אין 36 Cranwich Road, בבית חותנו."],
+['wed','bris','99 Clapton Common','חרדים',"ר' לייבל גליק הי\"ו","בן ר' הערשל בר\"י גליק · חתן הרב עקיבא האניג",'9:15'],
 /* add new lines above this one */
 ],
 showads:true, /* the switch for the adverts below: false = they are not shown on the page. Only Shmili decides this; never change it */
 /* adverts and notices from the daily sheet, shown under the simchas on that date only:
    ['date','name in English ~ name in Yiddish (or one name)','English','Yiddish exactly as printed','phone / second phone'] */
 ads:[
-['2026-12-27','Lee Avenue','Winter sale! 20% off everything in the shop except hats if you pay cash, 10% off by card. Buy now while the choice is still big. Open today until 7:00.','ווינטער סעיל! אלעס אין געשעפט (אויסער "הוטן") 20% אראפ [באצאהלט מיט מזומן] [מיט קארד 10% אראפ] ~ קויפט יעצט ווען די אויסוואהל איז נאך גרויס! אפן היינט ביז 7:00','020-8806-0070'],
-['2026-12-27','Satmar Meat Shop ~ סאטמאר פלייש געשעפט','Every Sunday, 15% discount on fresh raw meat.','יעדן זונטאג 15% דיסקאונט אויף פרישע רויע פלייש','8442-7455'],
-['2026-12-27','Ayin hora, by pouring lead ~ שפרעכט אפ עין הרע','With Harav Menachem Mendel Grinfeld.','שפרעכט אפ עין הרע דאהי דורך גיסן בליי, ביי: הרב מנחם מענדל גרינפעלד','07779-800-258'],
-['2026-12-27','Grill On The Hill','Open every day from 11:30 in the morning until 11:30 at night.','איז אפן יעדן טאג פון 11:30am אינדערפרי ביז 11:30pm ביינאכט','020-3601-6636'],
-['2026-12-27','Drinks4U','We deliver all kinds of water and sweet drinks.','מיר דעליווערן אלערליי וואסער און זיסע טרינקן','020-8050-5794 / 07471-560-018'],
-['2026-12-27','Chesed, volunteer hospital transport ~ "חסד" · Volunteer Hospital Transport','Drivers wanted, to keep up with all the chesed calls. If you can free up certain hours in the day or week, do a chesed and call.','מיר זיכן דרייווער\'ס צו קענען נאכקומען די אלע חסד קאלס, אויב קענט איר זיך פריי מאכן געוויסע שעות במשך די טאג / וואך, מאכט א "חסד" און רופט','8806-1000'],
 ['2026-12-28','Lee Avenue','Winter sale! 20% off everything in the shop except hats if you pay cash, 10% off by card. Today is Bank Holiday: open from 11:00 until 7:00.','ווינטער סעיל! אלעס אין געשעפט (אויסער "הוטן") 20% אראפ [באצאהלט מיט מזומן], [מיט קארד 10% אראפ] ~ היינט איז Bank Holiday מיר זענען אפן פון 11:00 ביז 7:00','020-8806-0070'],
 ['2026-12-28','Belfast Matzah Bakery','We are looking for a few more "velgers" (matzah rollers), bnei Torah. Call and leave a clear message.','מיר זיכן! נאך געציילטע "וועלגער\'ס" בני תורה, רופט: 020-8806-8575 און לאזט א קלאהרע מעסעדזש','020-8806-8575'],
 ['2026-12-28','Weiners','Sale! 15% off the whole men\'s department. Go in and enter a draw to win the whole shopping.','סעיל! 15% הנחה אויף די גאנצע מענער אפטיילונג, גייט אריין און א גורל צו געווינען דער גאנצע שאָפינג',''],
+['2026-12-29',"Hakaras hatov: Dr Wetzler ~ הכרת הטוב! דאקטאר \"וועצלער\" שיחי'","He has helped thousands of patients with the best and most devoted service for so many years, and now needs our help! Simply write a letter in his praise about how he, as a doctor, treated his patients and devoted himself to them. [See the other notices for where to send it.]","הכרת הטוב! דאקטאר \"וועצלער\" שיחי' וואס האט געהאלפן טויזענטער פאציענטן מיט דער בעסטער און געטרייער סערוויס אזויפיל יארן, דארף יעצט אונזער הילף! מיט פשוט שרייבן א בריוו \"בשבחו\" וויאזוי ער אלס דאקטאר האט באהאנדלט און זיך אפגעגעבן מיט זיינע פאציענטן [זעהט די אנדערע מודעות וואו עס צו שיקן]",''],
+['2026-12-29','Drinks4U','We deliver all kinds of water and sweet drinks.','מיר דעליווערן אלערליי וואסער און זיסע טרינקן','020-8050-5794 / 07471-560-018'],
+['2026-12-29','Satmar Meat Shop ~ סאטמאר פלייש געשעפט','Every Tuesday, a special 20% discount on the Deli department.','יעדן דינסטאג ספעציעלע דיסקאונט 20% אויף די Deli אפטיילונג','8442-7455'],
+['2026-12-29','Ayin hora, by pouring lead ~ שפרעכט אפ עין הרע','With Harav Menachem Mendel Grinfeld.','שפרעכט אפ עין הרע דאהי דורך גיסן בליי, ביי: הרב מנחם מענדל גרינפעלד','07779-800-258'],
+['2026-12-29','Antwerp, flat to let short term ~ אנטווערפען','A beautiful new 2 bedroom flat, for short term, suitable for Pshevorsk guests. Call 0032-483-998-052.',"א הערליכע נייע 2 בעדרום דירה, פאר Short Term פאסיג פאר פשעווארסק'ע געסט, 0032-483-998-052",''],
+['2026-12-29','Divrei Kodesh Shovavim ~ דברות קודש שובבי"ם','The set is available at Mesorah / Olam Hasefer.','צו באקומען: די סעט דברות קודש שובבי"ם ה"כ ביי: מסרה / עולם הספר',''],
+['2026-12-29','Shovavim Torahs of the Satmar Rebbe ~ שובבי"ם תורות',"Botei medrash, kollelim, yeshivos and chadorim that want to hear the Shovavim Torahs of the Satmar Rebbe zy\"a should call by Wednesday 3:00 in the afternoon.","בתי מדרשים / כוללים / ישיבות / חדרים, וואס ווילן הערן די שובבי\"ם תורות פון רביה\"ק מ'סאטמאר זי\"ע, זאלן רופן: 07757-825-590 ביז מיטוואך 3:00 נאכמיטאג",'07757-825-590'],
+['2026-12-29','Mordechai Rubinstein, heimishe musician ~ מרדכי רובינשטיין','A heimishe musician to enhance your sheva brochos / bar mitzvah, for £150.','א היימישע שפילער צו באשיינען אייערע שבע ברכות / בר מצוה | פאר £150 | מרדכי רובינשטיין','07561-684-092'],
 /* add new adverts above this one */
 ]};
