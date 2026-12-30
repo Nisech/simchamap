@@ -5,7 +5,7 @@
    Within one week, only add lines at the end: people's own lists remember the line numbers. */
 var WEEK={
 id:'2026-12-25', /* the Friday this list starts on */
-done:'2026-12-30 19:12', /* London date and time when simchas or notices were last put in or changed, 24-hour clock; the page shows it */
+done:'2026-12-30 20:17', /* London date and time when simchas or notices were last put in or changed, 24-hour clock; the page shows it */
 upto:'2026-12-31', /* the date of the newest sheet that is in here */
 parsha:"פר' ויחי - שמות תשפ\"ז", /* Shabbos's parsha - the next one; the page shows the first until Motzei Shabbos and the second from Sunday */
 views:{n:698,at:'2026-12-27'}, /* how many times the claude.ai page was opened */
@@ -102,7 +102,7 @@ events:[
 ['thu','shiur','45 Heathland Road',"ביהמ\"ד פינטער'ס","מנין תהלים ליל ששי - שובבי\"ם","",'',"Tehillim minyan, Thursday night at 12:00 midnight (chatzos)","דאנערשטאג ביינאכט 12:00 (כחצות)"],
 ['thu','shiur','45 Moundfield Road','ביאלא',"מנין תהלים ליל ששי - שובבי\"ם","",'',"Tehillim minyan, Thursday night at 12:00 midnight (chatzos)","דאנערשטאג ביינאכט 12:00 (כחצות)"],
 ['thu','shiur','26 Clapton Common','סאטמאר',"מנין תהלים ליל ששי - שובבי\"ם","",'',"Tehillim minyan, Thursday night at 12:00 midnight (chatzos)","דאנערשטאג ביינאכט 12:00 (כחצות)"],
-['fr2','shiur','67 Heathland Road','סאטמאר',"מניני תהלים - שובבי\"ם ת\"ת","",'',"Tehillim minyanim in Shovavim: Erev Shabbos 6:00, Shabbos 7:00 (the sheet doesn't say morning or evening)","ערש\"ק 6:00 ~ וביום השב\"ק 7:00"],
+['fr2','shiur','67 Heathland Road','סאטמאר',"מניני תהלים - שובבי\"ם ת\"ת","",'',"Tehillim minyanim in Shovavim: Erev Shabbos 6:00 am, Shabbos 7:00 am","ערש\"ק 6:00 ~ וביום השב\"ק 7:00"],
 ['fr2','shiur',"27 St Kilda's Road",'ביהמ"ד היכל התורה',"תפלת מנחה ועננו","בכל יום ו'",'1:00',"Mincha and Aneinu, every Friday. Change of venue.","יעדן פרייטאג. שינוי מקום."],
 /* add new lines above this one */
 ],
