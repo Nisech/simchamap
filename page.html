@@ -241,10 +241,17 @@ for(const d in st.sel)st.sel[d]=past(d)?[]:st.sel[d].filter(i=>ev[i]&&!over(ev[i
 st.day=DAYS[0][0];st.off=[];try{const d=sessionStorage.day;delete sessionStorage.day;if(DAYS.some(x=>x[0]==d))st.day=d}catch(e){}
 document.addEventListener('visibilitychange',()=>{if(!document.hidden&&(clock().d!=NOW.d||clock().m>NOW.m+60))location.reload()});
 /* ---------- street network ---------- */
-/* each road piece: from, to, kind (1 main, 2 one way, 4 no cars, 8 no walking, 16 big main road), then its points as steps */
+/* each road piece: from, to, kind (1 main, 2 one way, 4 no cars, 8 no walking, 16 big main road, 32 never by car), then its points as steps */
+/* places where the road is closed to cars but you can walk through (checked on walking maps, 1 Jan 2027): dead end, the road piece it meets, and where */
+[[2534,7371,3178,1853],[4513,13767,2862,2662],[5286,12634,1263,2566],[6081,10734,2120,1403],[6376,12635,1217,2571],[6399,8086,1639,2626],[6496,13237,1647,665],[10278,12747,1671,504],[10659,12677,3034,1932],[10949,5302,1036,2505]].forEach(([n,i,x,y])=>{const e=GEO.E[i],P=[[e[3],e[4]]];for(let j=5;j<e.length;j+=2)P.push([P[P.length-1][0]+e[j],P[P.length-1][1]+e[j+1]]);
+  const o=GEO.E.findIndex(q=>q[0]==n||q[1]==n),d=GEO.E[o];let q=[d[3],d[4]];if(d[1]==n)for(let j=5;j<d.length;j+=2)q=[q[0]+d[j],q[1]+d[j+1]];
+  const near=p=>Math.hypot(p[0]-x,p[1]-y)<1.5,mk=(a,b,f,p)=>[a,b,f,...p[0],...p.slice(1).flatMap((c,j)=>[c[0]-p[j][0],c[1]-p[j][1]])];let v,t=[x,y];
+  if(near(P[0])){v=e[0];t=P[0]}else if(near(P[P.length-1])){v=e[1];t=P[P.length-1]}else{let k=1,m=1e9;for(let j=1;j<P.length;j++){const c=Math.hypot(P[j][0]-x,P[j][1]-y)+Math.hypot(P[j-1][0]-x,P[j-1][1]-y)-Math.hypot(P[j][0]-P[j-1][0],P[j][1]-P[j-1][1]);if(c<m){m=c;k=j}}
+    v=GEO.N++;GEO.E[i]=mk(e[0],v,e[2],[...P.slice(0,k),t]);GEO.E.push(mk(v,e[1],e[2],[t,...P.slice(k)]));GEO.EN.push(GEO.EN[i])}
+  GEO.E.push(mk(n,v,36,[q,t]));GEO.EN.push(GEO.EN[o])});
 const edges=GEO.E.map(e=>{const p=[[e[3],e[4]]];for(let i=5;i<e.length;i+=2)p.push([p[p.length-1][0]+e[i],p[p.length-1][1]+e[i+1]]);const s=[0];let x0=1e9,x1=-1e9,y0=1e9,y1=-1e9;p.forEach((q,i)=>{if(i)s.push(s[i-1]+Math.hypot(q[0]-p[i-1][0],q[1]-p[i-1][1]));x0=Math.min(x0,q[0]);x1=Math.max(x1,q[0]);y0=Math.min(y0,q[1]);y1=Math.max(y1,q[1])});return{a:e[0],b:e[1],m:e[2]&1,f:e[2],p,s,len:s[s.length-1],x0,x1,y0,y1}});
 /* a wrong-way or closed piece isn't forbidden, only made very long, so there is always some route */
-const bad=(e,wrong)=>e.f&(car()?4:8)||wrong&&car()&&e.f&2,cost=(e,l,wrong)=>bad(e,wrong)?l*12+400:l;
+const bad=(e,wrong)=>e.f&(car()?4:8)||wrong&&car()&&e.f&2,cost=(e,l,wrong)=>bad(e,wrong)?l*12+(e.f&32?1e6:400):l;
 const adj=Array.from({length:GEO.N},()=>[]);edges.forEach((e,i)=>{adj[e.a].push([e.b,i,0]);adj[e.b].push([e.a,i,1])});
 const snapped={};
 function snap(q,name){const key=q[0]+','+q[1]+car()+(name||'');if(snapped[key])return snapped[key];const go=(nm,max)=>{let B={d:max};edges.forEach((e,i)=>{if(e.x0>q[0]+B.d||e.x1<q[0]-B.d||e.y0>q[1]+B.d||e.y1<q[1]-B.d||bad(e)||nm&&(GEO.EN[i]<0||GEO.S[GEO.EN[i]][0]!=nm))return;for(let j=1;j<e.p.length;j++){const a=e.p[j-1],b=e.p[j],dx=b[0]-a[0],dy=b[1]-a[1],l=dx*dx+dy*dy||1,t=Math.max(0,Math.min(1,((q[0]-a[0])*dx+(q[1]-a[1])*dy)/l)),x=a[0]+dx*t,y=a[1]+dy*t,d=Math.hypot(x-q[0],y-q[1]);if(d<B.d)B={d,e:i,at:e.s[j-1]+Math.sqrt(l)*t,p:[x,y]}}});return B.p&&B};return snapped[key]=name&&go(name,90)||go('',1e9)}
